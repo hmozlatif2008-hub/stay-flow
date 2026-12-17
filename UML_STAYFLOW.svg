@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2400" height="2200" viewBox="0 0 2400 2200">
+<rect width="100%" height="100%" fill="#F4F2EC"/>
+<style>text{font-family:"Segoe UI",Arial,sans-serif}</style>
+<rect x="100" y="48" width="122" height="42" fill="#F4EBD9" rx="18"/>
+<text x="120" y="76" fill="#A27635" font-size="21" font-weight="700" font-style="normal">UML</text>
+<text x="100" y="166" fill="#1D302B" font-size="48" font-weight="700" font-style="normal">STAYFLOW — Diagramme de classes</text>
+<text x="102" y="208" fill="#61716B" font-size="25" font-weight="400" font-style="normal">Modèle métier · Laravel / Eloquent · Base de données MySQL</text>
+<polyline points="100,235 2300,235" fill="none" stroke="#C9D5CE" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="700,535 900,535" fill="none" stroke="#53675F" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="755" y="504" fill="#61716B" font-size="19" font-weight="400" font-style="italic">effectue</text>
+<polyline points="670,1247 810,1247" fill="none" stroke="#53675F" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="694" y="1207" fill="#61716B" font-size="18" font-weight="400" font-style="italic">classe</text>
+<polyline points="1410,1272 1540,1272" fill="none" stroke="#53675F" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1418" y="1217" fill="#61716B" font-size="18" font-weight="400" font-style="italic">référence</text>
+<polyline points="1260,810 1260,930 1880,930 1880,1060" fill="none" stroke="#53675F" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1470" y="906" fill="#61716B" font-size="19" font-weight="400" font-style="italic">détaille</text>
+<polyline points="900,710 715,710 715,1795 930,1795" fill="none" stroke="#53675F" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="724" y="1478" fill="#61716B" font-size="18" font-weight="400" font-style="italic">enregistre</text>
+<rect x="100" y="300" width="600" height="475" fill="#FFFFFF" stroke="#C9D5CE" stroke-width="3" rx="18"/>
+<path d="M118,302 H682 Q698,302 698,318 V400 H102 V318 Q102,302 118,302 Z" fill="#E7EDF5"/>
+<text x="124" y="331" fill="#61716B" font-size="17" font-weight="400" font-style="italic">« Model · compte »</text>
+<text x="124" y="373" fill="#1D302B" font-size="31" font-weight="700" font-style="normal">User</text>
+<polyline points="102,401 698,401" fill="none" stroke="#C9D5CE" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="126" y="437" fill="#1D302B" font-size="21" font-weight="400" font-style="normal">− id: integer</text>
+<text x="126" y="471" fill="#1D302B" font-size="21" font-weight="400" font-style="normal">− name: string</text>
+<text x="126" y="505" fill="#1D302B" font-size="21" font-weight="400" font-style="normal">− email: string (unique)</text>
+<text x="126" y="539" fill="#1D302B" font-size="21" font-weight="400" font-style="normal">− phone: string?</text>
+<text x="126" y="573" fill="#1D302B" font-size="21" font-weight="400" font-style="normal">− role: string</text>
+<text x="126" y="607" fill="#1D302B" font-size="21" font-weight="400" font-style="normal">− password: hashed string</text>
+<polyline points="102,622 698,622" fill="none" stroke="#C9D5CE" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="126" y="654" fill="#A27635" font-size="20" font-weight="400" font-style="normal">+ reservations(): HasMany</text>
+<rect x="900" y="260" width="690" height="550" fill="#FFFFFF" stroke="#C9D5CE" stroke-width="3" rx="18"/>
+<path d="M918,262 H1572 Q1588,262 1588,278 V360 H902 V278 Q902,262 918,262 Z" fill="#E4EFE8"/>
+<text x="924" y="291" fill="#61716B" font-size="17" font-weight="400" font-style="italic">« Model · séjour »</text>
+<text x="924" y="333" fill="#1D302B" font-size="31" font-weight="700" font-style="normal">Reservation</text>
+<polyline points="902,361 1588,361" fill="none" stroke="#C9D5CE" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="926" y="397" fill="#1D302B" font-size="21" font-weight="400" font-style="normal">− id: integer</text>
+<text x="926" y="431" fill="#1D302B" font-size="21" font-weight="400" font-style="normal">− user_id: foreign key</text>
+<text x="926" y="465" fill="#1D302B" font-size="21" font-weight="400" font-style="normal">− reference: string (unique)</text>
+<text x="926" y="499" fill="#1D302B" font-size="21" font-weight="400" font-style="normal">− check_in / check_out: date</text>
+<text x="926" y="533" fill="#1D302B" font-size="21" font-weight="400" font-style="normal">− guests: integer</text>
+<text x="926" y="567" fill="#1D302B" font-size="21" font-weight="400" font-style="normal">− status: string</text>
+<text x="926" y="601" fill="#1D302B" font-size="21" font-weight="400" font-style="normal">− total_amount: decimal</text>
+<polyline points="902,616 1588,616" fill="none" stroke="#C9D5CE" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="926" y="648" fill="#A27635" font-size="20" font-weight="400" font-style="normal">+ user(): BelongsTo</text>
+<text x="926" y="680" fill="#A27635" font-size="20" font-weight="400" font-style="normal">+ items(): HasMany</text>
+<text x="926" y="712" fill="#A27635" font-size="20" font-weight="400" font-style="normal">+ payments(): HasMany</text>
+<rect x="1770" y="350" width="530" height="360" fill="#FFFFFF" stroke="#C9D5CE" stroke-width="3" rx="18"/>
+<path d="M1788,352 H2282 Q2298,352 2298,368 V450 H1772 V368 Q1772,352 1788,352 Z" fill="#F4EBD9"/>
+<text x="1794" y="381" fill="#61716B" font-size="17" font-weight="400" font-style="italic">« Model · message »</text>
+<text x="1794" y="423" fill="#1D302B" font-size="31" font-weight="700" font-style="normal">ContactMessage</text>
+<polyline points="1772,451 2298,451" fill="none" stroke="#C9D5CE" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1796" y="487" fill="#1D302B" font-size="21" font-weight="400" font-style="normal">− id: integer</text>
+<text x="1796" y="521" fill="#1D302B" font-size="21" font-weight="400" font-style="normal">− name: string</text>
+<text x="1796" y="555" fill="#1D302B" font-size="21" font-weight="400" font-style="normal">− email: string</text>
+<text x="1796" y="589" fill="#1D302B" font-size="21" font-weight="400" font-style="normal">− message: text</text>
+<text x="1796" y="623" fill="#1D302B" font-size="21" font-weight="400" font-style="normal">− read_at: datetime?</text>
+<rect x="100" y="1060" width="570" height="395" fill="#FFFFFF" stroke="#C9D5CE" stroke-width="3" rx="18"/>
+<path d="M118,1062 H652 Q668,1062 668,1078 V1160 H102 V1078 Q102,1062 118,1062 Z" fill="#E7EDF5"/>
+<text x="124" y="1091" fill="#61716B" font-size="17" font-weight="400" font-style="italic">« Model · catégorie »</text>
+<text x="124" y="1133" fill="#1D302B" font-size="31" font-weight="700" font-style="normal">RoomType</text>
+<polyline points="102,1161 668,1161" fill="none" stroke="#C9D5CE" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="126" y="1197" fill="#1D302B" font-size="21" font-weight="400" font-style="normal">− id: integer</text>
+<text x="126" y="1231" fill="#1D302B" font-size="21" font-weight="400" font-style="normal">− name: string</text>
+<text x="126" y="1265" fill="#1D302B" font-size="21" font-weight="400" font-style="normal">− capacity: integer</text>
+<text x="126" y="1299" fill="#1D302B" font-size="21" font-weight="400" font-style="normal">− base_price: decimal</text>
+<text x="126" y="1333" fill="#1D302B" font-size="21" font-weight="400" font-style="normal">− amenities: array</text>
+<polyline points="102,1348 668,1348" fill="none" stroke="#C9D5CE" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="126" y="1380" fill="#A27635" font-size="20" font-weight="400" font-style="normal">+ rooms(): HasMany</text>
+<rect x="810" y="1060" width="600" height="470" fill="#FFFFFF" stroke="#C9D5CE" stroke-width="3" rx="18"/>
+<path d="M828,1062 H1392 Q1408,1062 1408,1078 V1160 H812 V1078 Q812,1062 828,1062 Z" fill="#E4EFE8"/>
+<text x="834" y="1091" fill="#61716B" font-size="17" font-weight="400" font-style="italic">« Model · chambre »</text>
+<text x="834" y="1133" fill="#1D302B" font-size="31" font-weight="700" font-style="normal">Room</text>
+<polyline points="812,1161 1408,1161" fill="none" stroke="#C9D5CE" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="836" y="1197" fill="#1D302B" font-size="21" font-weight="400" font-style="normal">− id: integer</text>
+<text x="836" y="1231" fill="#1D302B" font-size="21" font-weight="400" font-style="normal">− room_type_id: foreign key</text>
+<text x="836" y="1265" fill="#1D302B" font-size="21" font-weight="400" font-style="normal">− number: string (unique)</text>
+<text x="836" y="1299" fill="#1D302B" font-size="21" font-weight="400" font-style="normal">− floor: integer?</text>
+<text x="836" y="1333" fill="#1D302B" font-size="21" font-weight="400" font-style="normal">− status: enum</text>
+<text x="836" y="1367" fill="#1D302B" font-size="21" font-weight="400" font-style="normal">− price_override: decimal?</text>
+<polyline points="812,1382 1408,1382" fill="none" stroke="#C9D5CE" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="836" y="1414" fill="#A27635" font-size="20" font-weight="400" font-style="normal">+ type(): BelongsTo</text>
+<text x="836" y="1446" fill="#A27635" font-size="20" font-weight="400" font-style="normal">+ reservationRooms(): HasMany</text>
+<text x="836" y="1478" fill="#A27635" font-size="20" font-weight="400" font-style="normal">+ getPriceAttribute(): float</text>
+<rect x="1540" y="1060" width="680" height="470" fill="#FFFFFF" stroke="#C9D5CE" stroke-width="3" rx="18"/>
+<path d="M1558,1062 H2202 Q2218,1062 2218,1078 V1160 H1542 V1078 Q1542,1062 1558,1062 Z" fill="#E7EDF5"/>
+<text x="1564" y="1091" fill="#61716B" font-size="17" font-weight="400" font-style="italic">« Model · détail »</text>
+<text x="1564" y="1133" fill="#1D302B" font-size="31" font-weight="700" font-style="normal">ReservationRoom</text>
+<polyline points="1542,1161 2218,1161" fill="none" stroke="#C9D5CE" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1566" y="1197" fill="#1D302B" font-size="21" font-weight="400" font-style="normal">− id: integer</text>
+<text x="1566" y="1231" fill="#1D302B" font-size="21" font-weight="400" font-style="normal">− reservation_id: foreign key</text>
+<text x="1566" y="1265" fill="#1D302B" font-size="21" font-weight="400" font-style="normal">− room_id: foreign key</text>
+<text x="1566" y="1299" fill="#1D302B" font-size="21" font-weight="400" font-style="normal">− nightly_price: decimal</text>
+<text x="1566" y="1333" fill="#1D302B" font-size="21" font-weight="400" font-style="normal">− nights: integer</text>
+<text x="1566" y="1367" fill="#1D302B" font-size="21" font-weight="400" font-style="normal">− subtotal: decimal</text>
+<polyline points="1542,1382 2218,1382" fill="none" stroke="#C9D5CE" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1566" y="1414" fill="#A27635" font-size="20" font-weight="400" font-style="normal">+ reservation(): BelongsTo</text>
+<text x="1566" y="1446" fill="#A27635" font-size="20" font-weight="400" font-style="normal">+ room(): BelongsTo</text>
+<rect x="930" y="1590" width="720" height="430" fill="#FFFFFF" stroke="#C9D5CE" stroke-width="3" rx="18"/>
+<path d="M948,1592 H1632 Q1648,1592 1648,1608 V1690 H932 V1608 Q932,1592 948,1592 Z" fill="#F4EBD9"/>
+<text x="954" y="1621" fill="#61716B" font-size="17" font-weight="400" font-style="italic">« Model · paiement »</text>
+<text x="954" y="1663" fill="#1D302B" font-size="31" font-weight="700" font-style="normal">Payment</text>
+<polyline points="932,1691 1648,1691" fill="none" stroke="#C9D5CE" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="956" y="1727" fill="#1D302B" font-size="21" font-weight="400" font-style="normal">− id: integer</text>
+<text x="956" y="1761" fill="#1D302B" font-size="21" font-weight="400" font-style="normal">− reservation_id: foreign key</text>
+<text x="956" y="1795" fill="#1D302B" font-size="21" font-weight="400" font-style="normal">− amount: decimal</text>
+<text x="956" y="1829" fill="#1D302B" font-size="21" font-weight="400" font-style="normal">− method: string</text>
+<text x="956" y="1863" fill="#1D302B" font-size="21" font-weight="400" font-style="normal">− status: enum</text>
+<text x="956" y="1897" fill="#1D302B" font-size="21" font-weight="400" font-style="normal">− transaction_reference: string?</text>
+<text x="956" y="1931" fill="#1D302B" font-size="21" font-weight="400" font-style="normal">− paid_at: datetime?</text>
+<polyline points="932,1946 1648,1946" fill="none" stroke="#C9D5CE" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="956" y="1978" fill="#A27635" font-size="20" font-weight="400" font-style="normal">+ reservation(): BelongsTo</text>
+<rect x="100" y="300" width="600" height="475" rx="18" fill="none" stroke="#C9D5CE" stroke-width="3"/>
+<rect x="900" y="260" width="690" height="550" rx="18" fill="none" stroke="#C9D5CE" stroke-width="3"/>
+<rect x="1770" y="350" width="530" height="360" rx="18" fill="none" stroke="#C9D5CE" stroke-width="3"/>
+<rect x="100" y="1060" width="570" height="395" rx="18" fill="none" stroke="#C9D5CE" stroke-width="3"/>
+<rect x="810" y="1060" width="600" height="470" rx="18" fill="none" stroke="#C9D5CE" stroke-width="3"/>
+<rect x="1540" y="1060" width="680" height="470" rx="18" fill="none" stroke="#C9D5CE" stroke-width="3"/>
+<rect x="930" y="1590" width="720" height="430" rx="18" fill="none" stroke="#C9D5CE" stroke-width="3"/>
+<rect x="704" y="544" width="32" height="32" fill="#FFFFFF" stroke="#C9D5CE" stroke-width="1" rx="12"/>
+<text x="714" y="568" fill="#1D302B" font-size="20" font-weight="700" font-style="normal">1</text>
+<rect x="842" y="544" width="51" height="32" fill="#FFFFFF" stroke="#C9D5CE" stroke-width="1" rx="12"/>
+<text x="852" y="568" fill="#1D302B" font-size="20" font-weight="700" font-style="normal">0..*</text>
+<rect x="673" y="1255" width="32" height="32" fill="#FFFFFF" stroke="#C9D5CE" stroke-width="1" rx="12"/>
+<text x="683" y="1279" fill="#1D302B" font-size="20" font-weight="700" font-style="normal">1</text>
+<rect x="746" y="1255" width="51" height="32" fill="#FFFFFF" stroke="#C9D5CE" stroke-width="1" rx="12"/>
+<text x="756" y="1279" fill="#1D302B" font-size="20" font-weight="700" font-style="normal">0..*</text>
+<rect x="1414" y="1280" width="32" height="32" fill="#FFFFFF" stroke="#C9D5CE" stroke-width="1" rx="12"/>
+<text x="1424" y="1304" fill="#1D302B" font-size="20" font-weight="700" font-style="normal">1</text>
+<rect x="1472" y="1280" width="51" height="32" fill="#FFFFFF" stroke="#C9D5CE" stroke-width="1" rx="12"/>
+<text x="1482" y="1304" fill="#1D302B" font-size="20" font-weight="700" font-style="normal">0..*</text>
+<rect x="1280" y="814" width="32" height="32" fill="#FFFFFF" stroke="#C9D5CE" stroke-width="1" rx="12"/>
+<text x="1290" y="838" fill="#1D302B" font-size="20" font-weight="700" font-style="normal">1</text>
+<rect x="1883" y="1024" width="51" height="32" fill="#FFFFFF" stroke="#C9D5CE" stroke-width="1" rx="12"/>
+<text x="1893" y="1048" fill="#1D302B" font-size="20" font-weight="700" font-style="normal">0..*</text>
+<rect x="726" y="692" width="32" height="32" fill="#FFFFFF" stroke="#C9D5CE" stroke-width="1" rx="12"/>
+<text x="736" y="716" fill="#1D302B" font-size="20" font-weight="700" font-style="normal">1</text>
+<rect x="842" y="1778" width="51" height="32" fill="#FFFFFF" stroke="#C9D5CE" stroke-width="1" rx="12"/>
+<text x="852" y="1802" fill="#1D302B" font-size="20" font-weight="700" font-style="normal">0..*</text>
+<text x="1780" y="778" fill="#61716B" font-size="18" font-weight="400" font-style="italic">Association sans classe applicative directe</text>
+<text x="1780" y="808" fill="#61716B" font-size="18" font-weight="400" font-style="normal">ContactMessage est envoyé par un visiteur.</text>
+<polyline points="100,2080 2300,2080" fill="none" stroke="#C9D5CE" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="100" y="2119" fill="#61716B" font-size="19" font-weight="400" font-style="normal">Cardinalités UML : 1 = exactement un · 0..* = zéro ou plusieurs</text>
+<text x="100" y="2151" fill="#61716B" font-size="18" font-weight="400" font-style="normal">Les traits montrent les relations des Models et des clés étrangères définies par les migrations.</text>
+</svg>
