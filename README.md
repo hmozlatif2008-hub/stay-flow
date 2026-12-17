@@ -88,5 +88,10 @@ Contact form submissions are stored in MySQL and can be reviewed under **Guest m
 - Admin: dashboard, room and reservation management, and `/api/admin/contact-messages`
 
 See [docs/DATABASE.md](docs/DATABASE.md) for the database relationships and [docs/TESTING.md](docs/TESTING.md) for a manual review checklist.
-"# stay-flow" 
-"# stay-flow" 
+
+## Presentation resources
+
+- [AHOK1 project overview](AHOK1.md)
+- [AHOK2 file-by-file code guide](AHOK2.md)
+- [UML class diagram](UML_STAYFLOW.png)
+
